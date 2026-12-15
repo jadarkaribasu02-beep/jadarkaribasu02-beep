@@ -54,6 +54,18 @@
 
 👉 [**Open the Codeforces Beginner Sheet**](https://codeforces.com/group/MWSDmqGsZm/contest/219774)
 
+## 🚀 Projects
+
+Here are some of my featured works:
+
+| Project | Description | Live Demo |
+|:---|:---|:---:|
+| **RuralX** | A village asset mapping platform to discover and explore rural resources. | [View Website](YOUR_RURALX_LINK) |
+| **LifeLink** | A blood donor registry and emergency volunteer network. | [View Project](YOUR_LIFELINK_LINK) |
+| **Personal Portfolio** | My personal portfolio showcasing my skills and projects. | [View Website](YOUR_PORTFOLIO_LINK) |
+
+
+
 
 ## 📚 Coding Formulas & DSA
 
