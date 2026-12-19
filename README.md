@@ -61,7 +61,7 @@ Here are some of my featured works:
 | Project | Description | Live Demo |
 |:---|:---|:---:|
 | **RuralX** | A village asset mapping platform to discover and explore rural resources. | [View Website](YOUR_RURALX_LINK) |
-| **LifeLink** | A blood donor registry and emergency volunteer network. | [View Project](YOUR_LIFELINK_LINK) |
+| **eCommerce** | eCommerce website  | [View Project](https://e-commerce-eta-eosin-31.vercel.app/) |
 | **Personal Portfolio** | My personal portfolio showcasing my skills and projects. | [View Website](YOUR_PORTFOLIO_LINK) |
 
 
