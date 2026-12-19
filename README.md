@@ -62,7 +62,7 @@ Here are some of my featured works:
 |:---|:---|:---:|
 | **RuralX** | A village asset mapping platform to discover and explore rural resources. | [View Website](YOUR_RURALX_LINK) |
 | **eCommerce** | eCommerce website  | [View Project](https://e-commerce-eta-eosin-31.vercel.app/) |
-| **Personal Portfolio** | My personal portfolio showcasing my skills and projects. | [View Website](YOUR_PORTFOLIO_LINK) |
+| **Portfolio** | My personal portfolio . | [View Website](https://portfolio-peach-eight-56.vercel.app/) |
 
 
 
